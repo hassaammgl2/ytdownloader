@@ -21,6 +21,7 @@ class MainWindow(QMainWindow):
         super().__init__()
         self.setWindowTitle("YouTube Downloader")
         self.setMinimumSize(900, 650)
+        self.setWindowIcon(QIcon(os.path.join(os.path.dirname(__file__), "..", "assets", "icon.png")))
         
         # Central widget
         self.central_widget = QWidget()

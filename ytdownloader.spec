@@ -11,6 +11,7 @@ a = Analysis(
         ('core', 'core'),
         ('workers', 'workers'),
         ('utils', 'utils'),
+        ('assets', 'assets'),
     ],
     hiddenimports=['PySide6'],
     hookspath=[],
