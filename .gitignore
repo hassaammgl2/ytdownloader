@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+
+# Distribution / Build
+build/
+dist/
+
+# IDEs
+.vscode/
+.idea/
+
+# Local Config (if kept in project root, though current implementation maps to home dir)
+config.json
+history.json
+*.log
